@@ -1,16 +1,18 @@
-## Hi there 👋
+[![Fluorine7 · Astronomy and software](sky.svg)](https://fluorine7.github.io/)
 
-<!--
-**Fluorine7/Fluorine7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我拍月食、太阳和深空，也把处理观测数据时反复用到的步骤写成工具。 [个人网站 ↗](https://fluorine7.github.io/)
 
-Here are some ideas to get you started:
+### 开源工具
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/Fluorine7/MoonLabeler"><img width="49%" src="moon.svg" alt="MoonLabeler · 月面标注"></a><a href="https://github.com/Fluorine7/AstroDrizzle-Studio"><img width="49%" src="stack.svg" alt="AstroDrizzle Studio · 图像叠加"></a>
+
+<a href="https://github.com/Fluorine7/Lunar-Eclipse-Align-Tool"><img width="49%" src="eclipse.svg" alt="月食圆面对齐工具"></a>
+<a href="https://github.com/Fluorine7/XiheFITSProcessor"><img width="49%" src="sun.svg" alt="羲和 FITS 处理工具"></a>
+
+[PixInsight 批处理脚本](https://github.com/Fluorine7/Fluorine7-PixInsight-Scripts) · [wbcal](https://github.com/Fluorine7/wbcal) · [J2000 ↔ JNow](https://github.com/Fluorine7/j2000-jnow-converter)
+
+### 闭源插件
+
+**AstroDiffraction** 为 PixInsight 图像添加衍射星芒。仅提供安装包，查看[下载与安装说明](https://github.com/Fluorine7/AstroDiffraction-PixInsight-Releases#readme)。
+
+<!-- calendar -->

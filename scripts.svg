@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="104" viewBox="0 0 424 104">
+<style>text{font-family:system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif}
+        .card{fill:#fbfcfe;stroke:#dce3ec}.name{fill:#202c40}.desc{fill:#566678}
+        .compact{display:none}
+        @media(prefers-color-scheme:dark){.card{fill:#111923;stroke:#2d3949}.name{fill:#e4edf6}.desc{fill:#a3b5c9}}
+        @media(max-width:335px){.wide{transform:translate(-6px,-15px) scale(1.3)}}
+        @media(max-width:245px){.wide{display:none}.compact{display:inline}}
+        
+@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+<g transform="translate(0 0)">
+        <rect class="card" x=".5" y=".5" width="414" height="103" rx="9"/>
+        <g class="wide">
+        <text class="name" x="23" y="45" font-size="15" font-weight="550">PixInsight 脚本</text>
+        <text class="desc" x="23" y="71" font-size="12.5">批量重命名、叠加与关键字编辑</text></g>
+        <text class="name compact" x="23" y="63" font-size="29" font-weight="500">PixInsight 脚本</text>
+        <g transform="translate(356 52)"><defs><linearGradient id="page" x2=".7" y2="1">
+        <stop stop-color="#b2c5f6"/><stop offset="1" stop-color="#7565c1"/></linearGradient></defs>
+        <rect x="-19" y="-21" width="37" height="45" rx="4" fill="#7466bd" opacity=".52" transform="rotate(-14)"/>
+        <path d="M-14 -24H7L19 -12V20Q19 24 15 24H-14Q-18 24 -18 20V-20Q-18 -24 -14 -24" fill="url(#page)" stroke="#99a1dc" stroke-width=".8"/>
+        <path d="M7 -24V-15Q7 -12 10 -12H19Z" fill="#dde6ff"/>
+        <path d="M-6 -3l-6 5 6 5M7 -3l6 5 -6 5M3 -6l-5 16" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
+        <path d="M-11 16H6M9 16H12" stroke="#d8e2ff" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M-27 -17Q-21 -17 -21 -24Q-21 -17 -15 -17Q-21 -17 -21 -10Q-21 -17 -27 -17" fill="#b7abf8"/></g></g>
+</svg>

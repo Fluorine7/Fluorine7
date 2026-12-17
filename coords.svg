@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="104" viewBox="0 0 424 104">
+<style>text{font-family:system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif}
+        .card{fill:#fbfcfe;stroke:#dce3ec}.name{fill:#202c40}.desc{fill:#566678}
+        .compact{display:none}
+        @media(prefers-color-scheme:dark){.card{fill:#111923;stroke:#2d3949}.name{fill:#e4edf6}.desc{fill:#a3b5c9}}
+        @media(max-width:335px){.wide{transform:translate(-6px,-15px) scale(1.3)}}
+        @media(max-width:245px){.wide{display:none}.compact{display:inline}}
+        
+@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+<g transform="translate(0 0)">
+        <rect class="card" x=".5" y=".5" width="414" height="103" rx="9"/>
+        <g class="wide">
+        <text class="name" x="23" y="45" font-size="15" font-weight="550">J2000 ↔ JNow</text>
+        <text class="desc" x="23" y="71" font-size="12.5">赤经与赤纬的历元转换</text></g>
+        <text class="name compact" x="23" y="63" font-size="29" font-weight="500">J2000 ↔ JNow</text>
+        <g transform="translate(356 52)"><defs><radialGradient id="sphere" cx=".25" cy=".2" r=".82">
+        <stop stop-color="#8acbd4"/><stop offset="1" stop-color="#365789"/></radialGradient></defs>
+        <g transform="rotate(21)" fill="none"><circle r="23" fill="url(#sphere)" stroke="#7dabbf" stroke-width=".9"/>
+        <path d="M0 -30V30" stroke="#9bd5e0" stroke-width="1.1"/>
+        <g stroke="#e1f6ff" opacity=".8" stroke-width=".8">
+        <ellipse rx="12" ry="23"/><ellipse rx="23" ry="6"/>
+        <path d="M-19 -13Q0 -4 19 -13M-19 13Q0 22 19 13"/></g>
+        <path d="M-22 4Q-33 10 -27 13Q-17 19 14 -5Q36 -23 20 -17" stroke="#f3bc7e" stroke-width="1.5"/>
+        <circle cx="14" cy="-5" r="2.8" fill="#ffda8b" stroke="#fff6d0" stroke-width=".8"/>
+        <circle cy="-29" r="1.7" fill="#74bfcf"/></g></g></g>
+</svg>

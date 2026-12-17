@@ -1,14 +1,14 @@
-[![Fluorine7 · 天文摄影作品集](sky.svg)](https://fluorine7.github.io/)
+[![Fluorine7 · 个人主页](sky.svg)](https://fluorine7.github.io/)
 
-#### 开源工具
+#### 工具与插件
 
 <a href="https://github.com/Fluorine7/MoonLabeler"><img width="50%" src="moon.svg" alt="MoonLabeler · 月面配准与地貌标注"></a><a href="https://github.com/Fluorine7/AstroDrizzle-Studio"><img width="50%" src="stack.svg" alt="AstroDrizzle Studio · Drizzle 叠加与场旋校正"></a>
 
 <a href="https://github.com/Fluorine7/Lunar-Eclipse-Align-Tool"><img width="50%" src="eclipse.svg" alt="Lunar Eclipse Align Tool · 月食序列圆面对齐"></a><a href="https://github.com/Fluorine7/XiheFITSProcessor"><img width="50%" src="sun.svg" alt="Xihe FITS Processor · 羲和号 FITS 拆分与转换"></a>
 
-[PixInsight 脚本](https://github.com/Fluorine7/Fluorine7-PixInsight-Scripts)　·　[wbcal](https://github.com/Fluorine7/wbcal)　·　[J2000 ↔ JNow](https://github.com/Fluorine7/j2000-jnow-converter)
+<a href="https://github.com/Fluorine7/Fluorine7-PixInsight-Scripts"><img width="50%" src="scripts.svg" alt="PixInsight 脚本 · 批量重命名、叠加与关键字编辑"></a><a href="https://github.com/Fluorine7/wbcal"><img width="50%" src="wbcal.svg" alt="wbcal · 从 RAW 计算白平衡系数"></a>
 
-**闭源插件**　[AstroDiffraction](https://github.com/Fluorine7/AstroDiffraction-PixInsight-Releases#readme "PixInsight 衍射星芒插件的下载与安装说明")　仅提供安装包
+<a href="https://github.com/Fluorine7/j2000-jnow-converter"><img width="50%" src="coords.svg" alt="J2000 ↔ JNow · 赤经与赤纬的历元转换"></a><a href="https://github.com/Fluorine7/AstroDiffraction-PixInsight-Releases#readme"><img width="50%" src="diffraction.svg" alt="AstroDiffraction · PixInsight 衍射星芒 · 闭源，仅提供安装包"></a>
 
 ![四个开源项目的年度提交星图与近 30 天活跃天数](activity.svg)
 

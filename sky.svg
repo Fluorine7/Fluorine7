@@ -23,6 +23,6 @@
     <path d="M-14 -9h4m3 0h4m12 0h4" stroke="#ffca8c" stroke-width="2"/>
     </g><rect width="848" height="150" fill="url(#shade)"/>
     <text x="35" y="73" font-size="30" letter-spacing=".6" font-weight="500" fill="#f3f6fc">Fluorine7</text>
-    <g class="tag"><text x="36" y="101" font-size="12.5" letter-spacing="1.5" fill="#c1cede">天文摄影作品集</text>
-    <path d="M144 100l8 -8m-7 0h7v7" fill="none" stroke="#c1cede" stroke-width="1.2"/></g></g>
+    <g class="tag"><text x="36" y="101" font-size="12.5" letter-spacing="1.5" fill="#c1cede">个人主页</text>
+    <path d="M100 100l8 -8m-7 0h7v7" fill="none" stroke="#c1cede" stroke-width="1.2"/></g></g>
 </svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="104" viewBox="0 0 424 104">
+<style>text{font-family:system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif}
+        .card{fill:#fbfcfe;stroke:#dce3ec}.name{fill:#202c40}.desc{fill:#566678}
+        .compact{display:none}
+        @media(prefers-color-scheme:dark){.card{fill:#111923;stroke:#2d3949}.name{fill:#e4edf6}.desc{fill:#a3b5c9}}
+        @media(max-width:335px){.wide{transform:translate(-6px,-15px) scale(1.3)}}
+        @media(max-width:245px){.wide{display:none}.compact{display:inline}}
+        
+@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+<g transform="translate(9 0)">
+        <rect class="card" x=".5" y=".5" width="414" height="103" rx="9"/>
+        <g class="wide">
+        <text class="name" x="23" y="45" font-size="15" font-weight="550">AstroDiffraction</text>
+        <text class="desc" x="23" y="71" font-size="12.5">PixInsight 衍射星芒 · 闭源，仅提供安装包</text></g>
+        <g class="compact"><text class="name" x="23" y="44" font-size="29" font-weight="500">星芒插件</text>
+            <text class="desc" x="23" y="81" font-size="25">闭源 · 仅安装包</text></g>
+        <g transform="translate(356 52)"><defs><radialGradient id="glow">
+        <stop stop-color="#fff"/><stop offset=".13" stop-color="#fff2c0"/>
+        <stop offset=".25" stop-color="#f8c785" stop-opacity=".94"/><stop offset=".5" stop-color="#df946a" stop-opacity=".38"/>
+        <stop offset="1" stop-color="#d69190" stop-opacity="0"/></radialGradient></defs>
+        <circle r="30" fill="url(#glow)"/>
+        <g transform="rotate(27)"><path d="M-33 0L-4 -2L-2 -4L0 -33L2 -4L4 -2L33 0L4 2L2 4L0 33L-2 4L-4 2Z" fill="#ffce88" stroke="#ecad6a" stroke-width=".45"/>
+        <path d="M-24 0Q0 0 0 -24Q0 0 24 0Q0 0 0 24Q0 0 -24 0" fill="#fffcdf"/>
+        <circle r="4.7" fill="#fffef5"/></g>
+        <path d="M-26 -13q6 0 6 -6q0 6 6 6q-6 0 -6 6q0 -6 -6 -6M16 18q5 0 5 -5q0 5 5 5q-5 0 -5 5q0 -5 -5 -5" fill="#92afd9"/>
+        <circle cx="23" cy="-13" r="1.35" fill="#f7bf8a"/><circle cx="-17" cy="21" r="1.3" fill="#c2a1d7"/></g></g>
+</svg>

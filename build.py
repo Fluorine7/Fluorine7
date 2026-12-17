@@ -16,6 +16,13 @@ PROJECTS = [
     ('eclipse', 'Lunar-Eclipse-Align-Tool', 'Lunar Eclipse Align Tool', '月食序列圆面对齐', '月食对齐'),
     ('sun', 'XiheFITSProcessor', 'Xihe FITS Processor', '羲和号 FITS 拆分与转换', '羲和 FITS'),
 ]
+# These links are displayed in the same grid, outside the four-repository data query.
+EXTRA_CARDS = [
+    ('scripts', 'Fluorine7-PixInsight-Scripts', 'PixInsight 脚本', '批量重命名、叠加与关键字编辑', 'PixInsight 脚本'),
+    ('wbcal', 'wbcal', 'wbcal', '从 RAW 计算白平衡系数', 'wbcal 白平衡'),
+    ('coords', 'j2000-jnow-converter', 'J2000 ↔ JNow', '赤经与赤纬的历元转换', 'J2000 ↔ JNow'),
+    ('diffraction', 'AstroDiffraction-PixInsight-Releases#readme', 'AstroDiffraction', 'PixInsight 衍射星芒 · 闭源，仅提供安装包', '星芒插件'),
+]
 FONT = 'system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif'
 
 
@@ -90,13 +97,57 @@ def landscape():
     <path d="M-14 -9h4m3 0h4m12 0h4" stroke="#ffca8c" stroke-width="2"/>
     </g><rect width="848" height="150" fill="url(#shade)"/>
     <text x="35" y="73" font-size="30" letter-spacing=".6" font-weight="500" fill="#f3f6fc">Fluorine7</text>
-    <g class="tag"><text x="36" y="101" font-size="12.5" letter-spacing="1.5" fill="#c1cede">天文摄影作品集</text>
-    <path d="M144 100l8 -8m-7 0h7v7" fill="none" stroke="#c1cede" stroke-width="1.2"/></g></g>''')
+    <g class="tag"><text x="36" y="101" font-size="12.5" letter-spacing="1.5" fill="#c1cede">个人主页</text>
+    <path d="M100 100l8 -8m-7 0h7v7" fill="none" stroke="#c1cede" stroke-width="1.2"/></g></g>''')
     save('sky',848,150,''.join(art),'@media(max-width:480px){.tag{transform:translate(-31px,-75px) scale(1.88)}}')
 
 
 def art_for(key):
     rng = Random(42)
+    if key=='scripts':
+        return '''<defs><linearGradient id="page" x2=".7" y2="1">
+        <stop stop-color="#b2c5f6"/><stop offset="1" stop-color="#7565c1"/></linearGradient></defs>
+        <rect x="-19" y="-21" width="37" height="45" rx="4" fill="#7466bd" opacity=".52" transform="rotate(-14)"/>
+        <path d="M-14 -24H7L19 -12V20Q19 24 15 24H-14Q-18 24 -18 20V-20Q-18 -24 -14 -24" fill="url(#page)" stroke="#99a1dc" stroke-width=".8"/>
+        <path d="M7 -24V-15Q7 -12 10 -12H19Z" fill="#dde6ff"/>
+        <path d="M-6 -3l-6 5 6 5M7 -3l6 5 -6 5M3 -6l-5 16" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
+        <path d="M-11 16H6M9 16H12" stroke="#d8e2ff" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M-27 -17Q-21 -17 -21 -24Q-21 -17 -15 -17Q-21 -17 -21 -10Q-21 -17 -27 -17" fill="#b7abf8"/>'''
+    if key=='wbcal':
+        return '''<defs>
+        <radialGradient id="r" cx=".3" cy=".15" r=".82"><stop stop-color="#ffb09d"/><stop offset="1" stop-color="#ed6477"/></radialGradient>
+        <radialGradient id="g" cx=".35" cy=".25" r=".8"><stop stop-color="#88efc9"/><stop offset="1" stop-color="#36b795"/></radialGradient>
+        <radialGradient id="b" cx=".3" cy=".2" r=".8"><stop stop-color="#a7daff"/><stop offset="1" stop-color="#5688dc"/></radialGradient>
+        <clipPath id="red"><circle cy="-11" r="16"/></clipPath>
+        <clipPath id="green"><circle cx="-11" cy="8" r="16"/></clipPath></defs>
+        <circle cy="-11" r="16" fill="url(#r)"/><circle cx="-11" cy="8" r="16" fill="url(#g)"/>
+        <circle cx="11" cy="8" r="16" fill="url(#b)"/>
+        <circle clip-path="url(#green)" cx="11" cy="8" r="16" fill="#8be2ef"/>
+        <g clip-path="url(#red)"><circle cx="-11" cy="8" r="16" fill="#ffdf9d"/>
+        <circle cx="11" cy="8" r="16" fill="#e2b5f0"/>
+        <circle clip-path="url(#green)" cx="11" cy="8" r="16" fill="white"/></g>'''
+    if key=='coords':
+        return '''<defs><radialGradient id="sphere" cx=".25" cy=".2" r=".82">
+        <stop stop-color="#8acbd4"/><stop offset="1" stop-color="#365789"/></radialGradient></defs>
+        <g transform="rotate(21)" fill="none"><circle r="23" fill="url(#sphere)" stroke="#7dabbf" stroke-width=".9"/>
+        <path d="M0 -30V30" stroke="#9bd5e0" stroke-width="1.1"/>
+        <g stroke="#e1f6ff" opacity=".8" stroke-width=".8">
+        <ellipse rx="12" ry="23"/><ellipse rx="23" ry="6"/>
+        <path d="M-19 -13Q0 -4 19 -13M-19 13Q0 22 19 13"/></g>
+        <path d="M-22 4Q-33 10 -27 13Q-17 19 14 -5Q36 -23 20 -17" stroke="#f3bc7e" stroke-width="1.5"/>
+        <circle cx="14" cy="-5" r="2.8" fill="#ffda8b" stroke="#fff6d0" stroke-width=".8"/>
+        <circle cy="-29" r="1.7" fill="#74bfcf"/></g>'''
+    if key=='diffraction':
+        return '''<defs><radialGradient id="glow">
+        <stop stop-color="#fff"/><stop offset=".13" stop-color="#fff2c0"/>
+        <stop offset=".25" stop-color="#f8c785" stop-opacity=".94"/><stop offset=".5" stop-color="#df946a" stop-opacity=".38"/>
+        <stop offset="1" stop-color="#d69190" stop-opacity="0"/></radialGradient></defs>
+        <circle r="30" fill="url(#glow)"/>
+        <g transform="rotate(27)"><path d="M-33 0L-4 -2L-2 -4L0 -33L2 -4L4 -2L33 0L4 2L2 4L0 33L-2 4L-4 2Z" fill="#ffce88" stroke="#ecad6a" stroke-width=".45"/>
+        <path d="M-24 0Q0 0 0 -24Q0 0 24 0Q0 0 0 24Q0 0 -24 0" fill="#fffcdf"/>
+        <circle r="4.7" fill="#fffef5"/></g>
+        <path d="M-26 -13q6 0 6 -6q0 6 6 6q-6 0 -6 6q0 -6 -6 -6M16 18q5 0 5 -5q0 5 5 5q-5 0 -5 5q0 -5 -5 -5" fill="#92afd9"/>
+        <circle cx="23" cy="-13" r="1.35" fill="#f7bf8a"/><circle cx="-17" cy="21" r="1.3" fill="#c2a1d7"/>'''
     if key=='stack':
         shapes=[]
         for i,col in enumerate(('#5378c3','#64bcb9','#b5dfeb')):
@@ -138,15 +189,19 @@ def art_for(key):
 
 
 def cards():
-    for i,(key,repo,title,desc,short) in enumerate(PROJECTS):
+    for i,(key,repo,title,desc,short) in enumerate(PROJECTS + EXTRA_CARDS):
         # A gutter inside each image avoids relying on whitespace in GitHub Markdown.
         x=9 if i%2 else 0
+        compact=f'<text class="name compact" x="23" y="63" font-size="29" font-weight="500">{short}</text>'
+        if key=='diffraction':
+            compact=f'''<g class="compact"><text class="name" x="23" y="44" font-size="29" font-weight="500">{short}</text>
+            <text class="desc" x="23" y="81" font-size="25">闭源 · 仅安装包</text></g>'''
         save(key,424,104,f'''<g transform="translate({x} 0)">
         <rect class="card" x=".5" y=".5" width="414" height="103" rx="9"/>
         <g class="wide">
         <text class="name" x="23" y="45" font-size="15" font-weight="550">{title}</text>
         <text class="desc" x="23" y="71" font-size="12.5">{desc}</text></g>
-        <text class="name compact" x="23" y="63" font-size="29" font-weight="500">{short}</text>
+        {compact}
         <g transform="translate(356 52)">{art_for(key)}</g></g>''','''
         .card{fill:#fbfcfe;stroke:#dce3ec}.name{fill:#202c40}.desc{fill:#566678}
         .compact{display:none}

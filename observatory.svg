@@ -19,7 +19,6 @@
     <path d="M-21 -18H21M-20 -16H20" stroke="#091225" stroke-width="2"/>
     <path d="M-16 -24Q-14 -35 -4 -38L2 -38Q-7 -32 -8 -23Z" fill="#49577b"/>
     <path d="M-19 -19A19 19 0 0 1 -6 -37" fill="none" stroke="#c9d6f2" stroke-width=".9"/>
-    <path d="M-11 -27l-12 -11" stroke="#091225" stroke-width="4"/><path d="M-26 -35l6 -6" stroke="#091225" stroke-width="2"/>
     <path d="M-14 -9h4m3 0h4m12 0h4" stroke="#ffca8c" stroke-width="2"/>
     </g><rect width="848" height="150" fill="url(#shade)"/>
     <text x="35" y="73" font-size="30" letter-spacing=".6" font-weight="500" fill="#f3f6fc">Fluorine7</text>

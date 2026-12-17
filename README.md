@@ -1,4 +1,4 @@
-[![Fluorine7 · 个人主页](sky.svg)](https://fluorine7.github.io/)
+[![Fluorine7 · 个人主页](observatory.svg)](https://fluorine7.github.io/)
 
 #### 工具与插件
 

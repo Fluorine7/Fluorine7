@@ -18,7 +18,7 @@
 
 | 开源工具 | 版本 | 发布日期 | 该版本下载次数 | Stars |
 | --- | --- | --- | ---: | ---: |
-| [MoonLabeler](https://github.com/Fluorine7/MoonLabeler/releases) | v0.12.5 | 2026-11-19 | 73 | 9 |
+| [MoonLabeler](https://github.com/Fluorine7/MoonLabeler/releases) | v0.12.5 | 2026-11-19 | 75 | 9 |
 | [AstroDrizzle Studio](https://github.com/Fluorine7/AstroDrizzle-Studio/releases) | v1.3.26 | 2026-12-12 | 5 | 2 |
 | [Lunar Eclipse Align Tool](https://github.com/Fluorine7/Lunar-Eclipse-Align-Tool/releases) | LETA130b | 2026-07-14 | 5 | 17 |
 | [Xihe FITS Processor](https://github.com/Fluorine7/XiheFITSProcessor/releases) | astronomy | 2024-05-14 | 7 | 0 |

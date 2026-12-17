@@ -4,4 +4,4 @@
 <rect width="100%" height="100%" rx="16" fill="url(#bg)"/><g transform="translate(49 54)" stroke="#ffd38b" stroke-width="2" fill="none"><circle r="18"/><path transform="rotate(0)" d="M0 22v7"/><path transform="rotate(30)" d="M0 22v7"/><path transform="rotate(60)" d="M0 22v7"/><path transform="rotate(90)" d="M0 22v7"/><path transform="rotate(120)" d="M0 22v7"/><path transform="rotate(150)" d="M0 22v7"/><path transform="rotate(180)" d="M0 22v7"/><path transform="rotate(210)" d="M0 22v7"/><path transform="rotate(240)" d="M0 22v7"/><path transform="rotate(270)" d="M0 22v7"/><path transform="rotate(300)" d="M0 22v7"/><path transform="rotate(330)" d="M0 22v7"/></g>
 <text x="95" y="43" font-size="24" font-weight="bold">XiheFITSProcessor</text>
 <text x="96" y="76" font-size="19">羲和 FITS 处理</text>
-<path stroke="#ffd38b" d="M30 95H429" opacity=".35"/><text x="30" y="119" style="font-size:14px" class="small">GitHub  ↗</text></svg>
+<path stroke="#ffd38b" d="M30 95H429" opacity=".35"/><text x="30" y="119" style="font-size:14px" class="small">★ 0   astronomy   ↓ 7   2024-05-14</text></svg>

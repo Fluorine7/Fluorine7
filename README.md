@@ -16,3 +16,10 @@
 **AstroDiffraction** 为 PixInsight 图像添加衍射星芒。仅提供安装包，查看[下载与安装说明](https://github.com/Fluorine7/AstroDiffraction-PixInsight-Releases#readme)。
 
 <!-- calendar -->
+### 提交星图
+
+![四个开源项目过去一年的提交与近 30 天活跃天数](activity.svg)
+
+每颗星代表一天，从左到右按周排列。星点越大，当天提交越多。仅统计上方四个卡片项目默认分支中 Fluorine7 的提交，日期按 UTC 计算。
+
+卡片中的 ↓ 表示所列正式版的附件下载次数。

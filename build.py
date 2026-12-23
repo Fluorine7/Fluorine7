@@ -7,7 +7,10 @@ from pathlib import Path
 from random import Random
 from xml.etree import ElementTree as ET
 import json
+import os
 import sys
+import time
+import urllib.error
 import urllib.request
 
 PROJECTS = [
@@ -241,9 +244,52 @@ def activity(counts,commits):
     ''')
 
 
+def retry_delay(error, attempt):
+    """Follow GitHub's rate-limit headers. Leave permission errors alone."""
+    headers = error.headers
+    retry_after = headers.get('Retry-After', '')
+    exhausted = headers.get('X-RateLimit-Remaining') == '0'
+    if error.code in (403, 429):
+        if (error.code == 403 and not exhausted and not retry_after
+                and 'rate limit' not in str(error.reason).lower()
+                and b'rate limit' not in error.read(2048).lower()):
+            return None
+        delay = int(retry_after) if retry_after.isdigit() else 60 * 2**attempt
+        reset = headers.get('X-RateLimit-Reset', '')
+        if exhausted and reset.isdigit():
+            delay = max(delay, int(reset) - int(time.time()) + 2)
+        return max(1, delay)
+    if error.code in (500, 502, 503, 504):
+        return max(5 * 2**attempt, int(retry_after) if retry_after.isdigit() else 0)
+    return None
+
+
 def api(path):
-    with urllib.request.urlopen('https://api.github.com/repos/Fluorine7/'+path,timeout=30) as f:
-        return json.load(f)
+    token = os.environ.get('PROFILE_API_TOKEN')
+    if os.environ.get('GITHUB_ACTIONS') == 'true' and not token:
+        raise RuntimeError('Missing PROFILE_API_TOKEN in the render step')
+    request = urllib.request.Request('https://api.github.com/repos/Fluorine7/' + path,
+                                     headers={'Accept': 'application/vnd.github+json',
+                                              'User-Agent': 'Fluorine7-profile'})
+    if token:
+        request.add_unredirected_header('Authorization', 'Bearer ' + token)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            with error:
+                delay = retry_delay(error, attempt)
+                if delay is None or delay > 3660 or attempt == 2:
+                    raise
+                reason = f'HTTP {error.code}'
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            if attempt == 2:
+                raise
+            delay = 5 * 2**attempt
+            reason = type(error).__name__
+        print(f'GitHub API {reason} for {path.split("/")[0]}, retrying in {delay}s', flush=True)
+        time.sleep(delay)
 
 
 def collect(today):

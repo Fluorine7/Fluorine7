@@ -10,9 +10,13 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
+    timeout-minutes: 70
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 build.py --live
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Refresh public project data
+        env:
+          PROFILE_API_TOKEN: ${{ github.token }}
+        run: python3 build.py --live
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

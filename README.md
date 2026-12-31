@@ -19,10 +19,10 @@
 | 开源工具 | 版本 | 发布日期 | 该版本下载次数 | Stars |
 | --- | --- | --- | ---: | ---: |
 | [MoonLabeler](https://github.com/Fluorine7/MoonLabeler/releases) | v0.12.10 | 2026-12-27 | 10 | 10 |
-| [AstroDrizzle Studio](https://github.com/Fluorine7/AstroDrizzle-Studio/releases) | v1.3.26 | 2026-12-12 | 7 | 2 |
+| [AstroDrizzle Studio](https://github.com/Fluorine7/AstroDrizzle-Studio/releases) | v1.5.2 | 2026-12-31 | 4 | 2 |
 | [Lunar Eclipse Align Tool](https://github.com/Fluorine7/Lunar-Eclipse-Align-Tool/releases) | LETA130b | 2026-07-14 | 5 | 17 |
 | [Xihe FITS Processor](https://github.com/Fluorine7/XiheFITSProcessor/releases) | astronomy | 2024-05-14 | 7 | 0 |
 
-下载次数为所列正式版所有附件的下载量之和。星图统计截至 2026-12-30 的 365 天内，Fluorine7 在这四个项目默认分支上的提交（UTC）。每个点代表一天，每列代表一周，星形表示当天至少有 6 次提交。
+下载次数为所列正式版所有附件的下载量之和。星图统计截至 2026-12-31 的 365 天内，Fluorine7 在这四个项目默认分支上的提交（UTC）。每个点代表一天，每列代表一周，星形表示当天至少有 6 次提交。
 
 </details>
